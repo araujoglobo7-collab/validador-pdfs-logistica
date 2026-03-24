@@ -1,0 +1,6 @@
+streamlit
+pymupdf
+openai
+numpy
+opencv-python-headless
+pillow
